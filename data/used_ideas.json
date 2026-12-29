@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T06:02:47.000231+08:00",
+  "updated_at": "2026-12-30T06:03:56.425872+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -38,8 +38,9 @@
       "topic": "Arah asap bakaran yang condong ke orang di dekat api",
       "angle": "Simulasi aliran udara saat tubuh menghalangi udara yang masuk ke arah api",
       "core_summary": "Udara panas di atas bara naik dan menarik udara dari sekitar. Tubuh yang menghalangi aliran dari satu sisi membuat asap condong ke arahnya; angin juga berpengaruh.",
-      "status": "in_production",
-      "updated_at": "2026-12-30T06:02:47.000231+08:00"
+      "status": "published",
+      "updated_at": "2026-12-30T06:03:56.425208+08:00",
+      "youtube_video_id": "j739x7pHyW4"
     }
   ]
 }
