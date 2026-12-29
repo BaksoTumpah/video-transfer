@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-29T11:10:54.410231+00:00",
+  "ideas": [
+    {
+      "id": "hujan_es",
+      "source_file": "hujan_es.json",
+      "title": "Kenapa Es Batu Bisa Jatuh dari Langit, Kak?",
+      "topic": "Proses terbentuknya hujan es",
+      "angle": "Air terdorong naik di awan petir, membeku, membesar, lalu jatuh",
+      "core_summary": "Proses pembentukan hujan es di dalam awan badai.",
+      "status": "existing_in_repository"
+    },
+    {
+      "id": "hujan_meteor",
+      "source_file": "hujan_meteor.json",
+      "title": "Kenapa Ada Hujan Meteor di Awal Tahun, Kak?",
+      "topic": "Fenomena hujan meteor Quadrantid",
+      "angle": "Bumi melintasi debu asteroid dan menghasilkan meteor yang terlihat di langit",
+      "core_summary": "Asal debu meteor, perlintasan Bumi, dan pembakaran serpihan di atmosfer.",
+      "status": "existing_in_repository"
+    },
+    {
+      "id": "suara_kembang_api",
+      "source_file": "kenapa_suara_kembang_api_telat.json",
+      "title": "Kenapa Suara Kembang Api Telat, Kak?",
+      "topic": "Perbedaan kecepatan cahaya dan suara",
+      "angle": "Menghitung jarak ledakan kembang api dari jeda cahaya dan bunyi",
+      "core_summary": "Cahaya sampai lebih dahulu daripada suara sehingga jedanya dapat digunakan untuk memperkirakan jarak.",
+      "status": "existing_in_repository"
+    }
+  ]
+}
