@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T19:15:41.619592+08:00",
+  "updated_at": "2026-12-29T19:15:43.786929+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -38,8 +38,9 @@
       "topic": "Tes",
       "angle": "Tes",
       "core_summary": "Tes perubahan status.",
-      "status": "in_production",
-      "updated_at": "2026-12-29T19:15:41.619592+08:00"
+      "status": "published",
+      "updated_at": "2026-12-29T19:15:43.786570+08:00",
+      "youtube_video_id": "TEST_VIDEO_ID"
     }
   ]
 }
