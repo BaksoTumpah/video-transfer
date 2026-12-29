@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T19:15:43.786929+08:00",
+  "updated_at": "2026-12-30T06:02:47.000231+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -28,6 +28,18 @@
       "angle": "Menghitung jarak ledakan kembang api dari jeda cahaya dan bunyi",
       "core_summary": "Cahaya sampai lebih dahulu daripada suara sehingga jedanya dapat digunakan untuk memperkirakan jarak.",
       "status": "existing_in_repository"
+    },
+    {
+      "id": "asap_bakaran_mengejar_kita",
+      "created_at": "2026-12-30T06:02:47.000231+08:00",
+      "source_file": "kenapa_asap_bakaran_ngejar_kita.json",
+      "source_filename": "kenapa_asap_bakaran_ngejar_kita.mp4",
+      "title": "Kenapa Asap Bakaran Selalu Ngejar Kita, Kak? #shorts",
+      "topic": "Arah asap bakaran yang condong ke orang di dekat api",
+      "angle": "Simulasi aliran udara saat tubuh menghalangi udara yang masuk ke arah api",
+      "core_summary": "Udara panas di atas bara naik dan menarik udara dari sekitar. Tubuh yang menghalangi aliran dari satu sisi membuat asap condong ke arahnya; angin juga berpengaruh.",
+      "status": "in_production",
+      "updated_at": "2026-12-30T06:02:47.000231+08:00"
     }
   ]
 }
