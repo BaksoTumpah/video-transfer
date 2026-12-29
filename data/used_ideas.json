@@ -28,19 +28,6 @@
       "angle": "Menghitung jarak ledakan kembang api dari jeda cahaya dan bunyi",
       "core_summary": "Cahaya sampai lebih dahulu daripada suara sehingga jedanya dapat digunakan untuk memperkirakan jarak.",
       "status": "existing_in_repository"
-    },
-    {
-      "id": "test_status_20261229",
-      "created_at": "2026-12-29T19:15:41.619592+08:00",
-      "source_file": "test_status.json",
-      "source_filename": "test_status.mp4",
-      "title": "Tes status upload",
-      "topic": "Tes",
-      "angle": "Tes",
-      "core_summary": "Tes perubahan status.",
-      "status": "published",
-      "updated_at": "2026-12-29T19:15:43.786570+08:00",
-      "youtube_video_id": "TEST_VIDEO_ID"
     }
   ]
 }
