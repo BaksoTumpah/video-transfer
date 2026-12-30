@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T07:03:32.911266+08:00",
+  "updated_at": "2026-12-31T07:05:03.977191+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -77,8 +77,9 @@
       "topic": "Penyebab hujan sering turun saat pergantian tahun",
       "angle": "Simulasi angin monsun Asia membawa uap air dari laut ke Indonesia",
       "core_summary": "Akhir tahun angin monsun Asia membawa udara lembap. Uap naik, mendingin, membentuk awan dan hujan. Pola hujan tiap daerah berbeda.",
-      "status": "in_production",
-      "updated_at": "2026-12-31T07:03:32.911266+08:00"
+      "status": "partial",
+      "updated_at": "2026-12-31T07:05:03.976786+08:00",
+      "youtube_video_id": "OesPLWWjPHk"
     }
   ]
 }
