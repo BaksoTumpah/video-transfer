@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T17:32:09.174671+08:00",
+  "updated_at": "2026-12-30T17:33:45.478575+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -64,8 +64,9 @@
       "topic": "Hujan yang turun saat matahari bersinar",
       "angle": "Tiga penyebab yang membuat hujan terasa datang tanpa awan: angin, awan yang bubar, dan sinar miring",
       "core_summary": "Hujan tetap berasal dari awan. Tetesnya bisa ditiup angin dari jauh, awannya bisa hilang saat tetes masih jatuh, atau matahari menyinari dari samping.",
-      "status": "in_production",
-      "updated_at": "2026-12-30T17:32:09.174671+08:00"
+      "status": "published",
+      "updated_at": "2026-12-30T17:33:45.477891+08:00",
+      "youtube_video_id": "J8sPj7uNh0s"
     }
   ]
 }
