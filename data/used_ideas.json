@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T16:18:39.857921+08:00",
+  "updated_at": "2026-12-30T16:20:07.233147+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -51,8 +51,9 @@
       "topic": "Bentuk asli tetes hujan saat jatuh",
       "angle": "Simulasi tarik-menarik antara tegangan permukaan dan dorongan udara pada tetes kecil dan besar",
       "core_summary": "Tetes hujan tidak berbentuk air mata. Tetes kecil hampir bulat, tetes besar gepeng di bagian bawah, dan yang terlalu besar pecah menjadi tetes kecil.",
-      "status": "in_production",
-      "updated_at": "2026-12-30T16:18:39.857921+08:00"
+      "status": "published",
+      "updated_at": "2026-12-30T16:20:07.232741+08:00",
+      "youtube_video_id": "5sv1YBu_Wcw"
     }
   ]
 }
