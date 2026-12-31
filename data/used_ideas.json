@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T13:00:50.887826+08:00",
+  "updated_at": "2026-12-31T18:02:33.747609+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -93,6 +93,19 @@
       "status": "published",
       "updated_at": "2026-12-31T13:00:50.887396+08:00",
       "youtube_video_id": "fpOO54z_LXY"
+    },
+    {
+      "id": "terompet_tahun_baru_nyaring",
+      "created_at": "2026-12-31T18:02:33.747609+08:00",
+      "source_file": "terompet_nyaring.json",
+      "source_filename": "terompet_nyaring.mp4",
+      "title": "Kenapa Terompet Bisa Bunyi Kencang, Kak? #shorts",
+      "topic": "Cara terompet tahun baru menghasilkan bunyi nyaring",
+      "angle": "Simulasi 2D lidah getar membuka-menutup celah dan perbandingan tanpa serta dengan corong",
+      "core_summary": "Tiupan menggetarkan lidah plastik sehingga aliran udara terputus-putus menjadi gelombang suara. Corong membantu getaran berpindah ke udara luar sehingga terdengar lebih kencang.",
+      "status": "partial",
+      "updated_at": "2026-12-31T18:02:33.747609+08:00",
+      "youtube_video_id": "3xh3w9eIaZc"
     }
   ]
 }
