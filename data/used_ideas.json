@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T11:15:24.976132+08:00",
+  "updated_at": "2026-12-31T11:15:27.232752+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -90,8 +90,8 @@
       "topic": "Kenapa Tahun Baru di Sana Duluan, Kak? #shorts",
       "angle": "Di sana udah tahun baru, di sini masih sore? Kamu WIB, WITA, atau WIT?",
       "core_summary": "Di Kiribati sudah 2027, di sini masih sore. Kok bisa? Lihat Bumi berputar, zona waktu, dan urutan tahun baru di Indonesia.\n\n#shorts #TahunBaru2027 #ZonaWaktu #FaktaUnik #Sains",
-      "status": "published",
-      "updated_at": "2026-12-31T11:15:24.975475+08:00",
+      "status": "published_cleanup_pending",
+      "updated_at": "2026-12-31T11:15:27.232388+08:00",
       "youtube_video_id": "fpOO54z_LXY"
     }
   ]
