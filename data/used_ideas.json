@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T18:02:33.747609+08:00",
+  "updated_at": "2027-01-01T07:26:09.324725+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -106,6 +106,18 @@
       "status": "partial",
       "updated_at": "2026-12-31T18:02:33.747609+08:00",
       "youtube_video_id": "3xh3w9eIaZc"
+    },
+    {
+      "id": "gempa_laut_terasa_jauh",
+      "created_at": "2027-01-01T07:26:09.324725+08:00",
+      "source_file": "kenapa_gempa_laut_terasa_jauh.json",
+      "source_filename": "kenapa_gempa_laut_terasa_jauh.mp4",
+      "title": "Gempa di Laut Kok Terasa sampai Bali? #shorts",
+      "topic": "Gempa di laut terasa sampai daerah jauh",
+      "angle": "Kenapa gempa M6,8 di laut tenggara Trenggalek terasa sampai Bali",
+      "core_summary": "Batuan di dalam lempeng patah, gelombangnya merambat jauh lewat batuan, dan tanah lunak bisa memperkuat guncangan.",
+      "status": "in_production",
+      "updated_at": "2027-01-01T07:26:09.324725+08:00"
     }
   ]
 }
