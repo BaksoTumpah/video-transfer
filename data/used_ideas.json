@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T17:06:48.228418+08:00",
+  "updated_at": "2027-01-02T06:30:53.510905+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -168,6 +168,18 @@
       "status": "published",
       "updated_at": "2027-01-01T17:06:48.227966+08:00",
       "youtube_video_id": "Pv_TUD12OPo"
+    },
+    {
+      "id": "kuping_berdenging_setelah_petasan",
+      "created_at": "2027-01-02T06:30:53.510905+08:00",
+      "source_file": "kenapa_kuping_berdenging.json",
+      "source_filename": "kenapa_kuping_berdenging.mp4",
+      "title": "Kenapa Kuping Berdenging Setelah Petasan? #shorts",
+      "topic": "Telinga berdenging setelah suara keras",
+      "angle": "Simulasi sel rambut di telinga dalam yang kewalahan dan dugaan respons otak",
+      "core_summary": "Suara keras bisa membuat sel rambut di telinga dalam kewalahan. Ilmuwan menduga otak menaikkan kepekaan saat sinyal berkurang, sehingga muncul bunyi nging.",
+      "status": "in_production",
+      "updated_at": "2027-01-02T06:30:53.510905+08:00"
     }
   ]
 }
