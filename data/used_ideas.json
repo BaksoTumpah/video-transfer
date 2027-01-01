@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T15:41:03.624630+08:00",
+  "updated_at": "2027-01-01T17:05:17.753598+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -155,6 +155,18 @@
       "angle": "Animasi 2D joget dan band warga kampung menyambut tahun baru",
       "core_summary": "Perempuan menyanyi, laki-laki main gitar, kucing main drum, dan warga berjoget membuka tahun 2027.",
       "status": "in_production"
+    },
+    {
+      "id": "kenapa_pedas_bikin_keringetan",
+      "created_at": "2027-01-01T17:05:17.753598+08:00",
+      "source_file": "kenapa_pedas_bikin_keringetan.json",
+      "source_filename": "kenapa_pedas_bikin_keringetan.mp4",
+      "title": "Kenapa Pedas Bikin Keringetan, Kak?",
+      "topic": "Makan pedas bikin keringetan",
+      "angle": "Kapsaisin menipu sensor panas sehingga tubuh mendinginkan diri",
+      "core_summary": "Kapsaisin menempel di sensor panas. Otak mengira badan kepanasan, lalu keringat keluar untuk mendinginkan.",
+      "status": "in_production",
+      "updated_at": "2027-01-01T17:05:17.753598+08:00"
     }
   ]
 }
