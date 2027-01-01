@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T15:07:54.762920+08:00",
+  "updated_at": "2027-01-01T15:09:16.566412+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -142,8 +142,9 @@
       "topic": "Angin dingin sebelum hujan",
       "angle": "Udara dingin dari awan hujan turun, menyebar, dan sampai lebih dulu",
       "core_summary": "Sebagian air hujan menguap dan mendinginkan udara. Udara dingin yang berat turun, menyebar di tanah, dan bisa sampai sebelum hujan.",
-      "status": "in_production",
-      "updated_at": "2027-01-01T15:07:54.762920+08:00"
+      "status": "published",
+      "updated_at": "2027-01-01T15:09:16.565999+08:00",
+      "youtube_video_id": "7Vjn5ckZaCk"
     }
   ]
 }
