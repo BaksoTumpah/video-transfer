@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T14:14:40.540291+08:00",
+  "updated_at": "2027-01-01T15:07:54.762920+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -132,6 +132,18 @@
       "status": "published",
       "updated_at": "2027-01-01T14:14:40.539576+08:00",
       "youtube_video_id": "4xHUlPpKgOc"
+    },
+    {
+      "id": "angin_dingin_sebelum_hujan",
+      "created_at": "2027-01-01T15:07:54.762920+08:00",
+      "source_file": "angin_dingin_sebelum_hujan.json",
+      "source_filename": "angin_dingin_sebelum_hujan.mp4",
+      "title": "Kenapa Angin Dingin Datang Sebelum Hujan, Kak?",
+      "topic": "Angin dingin sebelum hujan",
+      "angle": "Udara dingin dari awan hujan turun, menyebar, dan sampai lebih dulu",
+      "core_summary": "Sebagian air hujan menguap dan mendinginkan udara. Udara dingin yang berat turun, menyebar di tanah, dan bisa sampai sebelum hujan.",
+      "status": "in_production",
+      "updated_at": "2027-01-01T15:07:54.762920+08:00"
     }
   ]
 }
