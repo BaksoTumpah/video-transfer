@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T14:13:17.290855+08:00",
+  "updated_at": "2027-01-01T14:14:40.540291+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -129,8 +129,9 @@
       "topic": "Kenapa tidak semua gempa laut menimbulkan tsunami",
       "angle": "Gempa besar di laut tetapi tidak ada tsunami",
       "core_summary": "Tsunami umumnya butuh dasar laut naik atau turun; kekuatan dan kedalaman gempa ikut menentukan. Di pantai, gempa kuat atau lama berarti segera ke tempat tinggi.",
-      "status": "in_production",
-      "updated_at": "2027-01-01T14:13:17.290855+08:00"
+      "status": "published",
+      "updated_at": "2027-01-01T14:14:40.539576+08:00",
+      "youtube_video_id": "4xHUlPpKgOc"
     }
   ]
 }
