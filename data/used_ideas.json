@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T06:30:53.510905+08:00",
+  "updated_at": "2027-01-02T06:32:21.015689+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -178,8 +178,9 @@
       "topic": "Telinga berdenging setelah suara keras",
       "angle": "Simulasi sel rambut di telinga dalam yang kewalahan dan dugaan respons otak",
       "core_summary": "Suara keras bisa membuat sel rambut di telinga dalam kewalahan. Ilmuwan menduga otak menaikkan kepekaan saat sinyal berkurang, sehingga muncul bunyi nging.",
-      "status": "in_production",
-      "updated_at": "2027-01-02T06:30:53.510905+08:00"
+      "status": "published",
+      "updated_at": "2027-01-02T06:32:21.014971+08:00",
+      "youtube_video_id": "AaPffWjvYDk"
     }
   ]
 }
