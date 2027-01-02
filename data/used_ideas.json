@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T17:17:27.427793+08:00",
+  "updated_at": "2027-01-02T17:33:56.093846+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -233,6 +233,15 @@
       "source_filename": "kenapa_laron_serbu_lampu.mp4",
       "title": "Kenapa Laron Serbu Lampu, Kak?",
       "youtube_video_id": "ks6PbR3c92s"
+    },
+    {
+      "id": "kenapa_pelangi_melengkung",
+      "topic": "Kenapa pelangi bentuknya melengkung",
+      "angle": "Simulasi cahaya di tetes air pada sudut sekitar 42 derajat membentuk lingkaran yang terpotong tanah",
+      "core_summary": "Cahaya matahari dibelokkan, dipantulkan dan diurai tetes air pada sudut tertentu sehingga pelangi sebenarnya lingkaran; tanah menutupi bagian bawahnya",
+      "status": "in_production",
+      "created_at": "2027-01-02T17:33:56.093846+08:00",
+      "updated_at": "2027-01-02T17:33:56.093846+08:00"
     }
   ]
 }
