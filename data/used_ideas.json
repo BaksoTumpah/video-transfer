@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T12:13:39.076269+08:00",
+  "updated_at": "2027-01-02T15:41:28.666948+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -103,8 +103,8 @@
       "topic": "Cara terompet tahun baru menghasilkan bunyi nyaring",
       "angle": "Simulasi 2D lidah getar membuka-menutup celah dan perbandingan tanpa serta dengan corong",
       "core_summary": "Tiupan menggetarkan lidah plastik sehingga aliran udara terputus-putus menjadi gelombang suara. Corong membantu getaran berpindah ke udara luar sehingga terdengar lebih kencang.",
-      "status": "partial",
-      "updated_at": "2026-12-31T18:02:33.747609+08:00",
+      "status": "published",
+      "updated_at": "2027-01-02T15:41:28.666541+08:00",
       "youtube_video_id": "3xh3w9eIaZc"
     },
     {
