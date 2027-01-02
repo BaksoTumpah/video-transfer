@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T11:36:54.699054+08:00",
+  "updated_at": "2027-01-02T11:54:16.515645+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -207,6 +207,15 @@
       "status": "published",
       "updated_at": "2027-01-02T11:36:54.698633+08:00",
       "youtube_video_id": "plLUelpGrY0"
+    },
+    {
+      "id": "kenapa_tanah_wangi_saat_hujan",
+      "topic": "Bau tanah saat hujan (petrichor)",
+      "angle": "Tetes hujan menyemprotkan aroma tanah lewat gelembung udara",
+      "core_summary": "Bau khas saat hujan berasal dari geosmin bakteri tanah dan minyak tanaman yang terlempar ke udara sebagai percikan halus.",
+      "status": "in_production",
+      "created_at": "2027-01-02T11:54:16.515645+08:00",
+      "updated_at": "2027-01-02T11:54:16.515645+08:00"
     }
   ]
 }
