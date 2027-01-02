@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T08:36:02.127611+08:00",
+  "updated_at": "2027-01-02T08:37:41.059832+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -191,8 +191,9 @@
       "topic": "Perihelion dan penyebab musim",
       "angle": "Kenapa Bumi paling dekat Matahari tetapi tidak gosong",
       "core_summary": "Bumi paling dekat Matahari pada awal Januari, tetapi bedanya hanya sekitar tiga persen. Musim terjadi karena kemiringan sumbu Bumi, bukan jarak.",
-      "status": "in_production",
-      "updated_at": "2027-01-02T08:36:02.127611+08:00"
+      "status": "published",
+      "updated_at": "2027-01-02T08:37:41.059371+08:00",
+      "youtube_video_id": "0ngaCGbbvfU"
     }
   ]
 }
