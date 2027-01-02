@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T18:10:42.579434+08:00",
+  "updated_at": "2027-01-02T18:17:12.250243+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -239,9 +239,9 @@
       "topic": "Kenapa pelangi bentuknya melengkung",
       "angle": "Simulasi cahaya di tetes air pada sudut sekitar 42 derajat membentuk lingkaran yang terpotong tanah",
       "core_summary": "Pelangi sebenarnya lingkaran. Tetes hujan pada sudut tertentu mengirim warna ke mata dan tanah menutupi bagian bawahnya.",
-      "status": "partial",
+      "status": "published",
       "created_at": "2027-01-02T17:33:56.093846+08:00",
-      "updated_at": "2027-01-02T18:10:42.579024+08:00",
+      "updated_at": "2027-01-02T18:17:12.249718+08:00",
       "source_file": "kenapa_pelangi_melengkung.json",
       "source_filename": "kenapa_pelangi_melengkung.mp4",
       "title": "Kenapa Pelangi Melengkung, Kak? #shorts",
