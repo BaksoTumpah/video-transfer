@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T11:35:32.211101+08:00",
+  "updated_at": "2027-01-02T11:36:54.699054+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -204,8 +204,9 @@
       "topic": "Bau busuk bunga bangkai",
       "angle": "Bau dan panas bunga memanggil serangga pembawa serbuk sari",
       "core_summary": "Bunga bangkai mengeluarkan bau seperti daging busuk dan menghangat agar bau menyebar. Lalat dan kumbang bangkai datang lalu membawa serbuk sari.",
-      "status": "in_production",
-      "updated_at": "2027-01-02T11:35:32.211101+08:00"
+      "status": "published",
+      "updated_at": "2027-01-02T11:36:54.698633+08:00",
+      "youtube_video_id": "plLUelpGrY0"
     }
   ]
 }
