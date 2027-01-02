@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T08:37:41.059832+08:00",
+  "updated_at": "2027-01-02T11:35:32.211101+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -194,6 +194,18 @@
       "status": "published",
       "updated_at": "2027-01-02T08:37:41.059371+08:00",
       "youtube_video_id": "0ngaCGbbvfU"
+    },
+    {
+      "id": "kenapa_bunga_bangkai_bau",
+      "created_at": "2027-01-02T11:35:32.211101+08:00",
+      "source_file": "kenapa_bunga_bangkai_bau.json",
+      "source_filename": "kenapa_bunga_bangkai_bau.mp4",
+      "title": "Kenapa Bunga Bangkai Baunya Busuk, Kak?",
+      "topic": "Bau busuk bunga bangkai",
+      "angle": "Bau dan panas bunga memanggil serangga pembawa serbuk sari",
+      "core_summary": "Bunga bangkai mengeluarkan bau seperti daging busuk dan menghangat agar bau menyebar. Lalat dan kumbang bangkai datang lalu membawa serbuk sari.",
+      "status": "in_production",
+      "updated_at": "2027-01-02T11:35:32.211101+08:00"
     }
   ]
 }
