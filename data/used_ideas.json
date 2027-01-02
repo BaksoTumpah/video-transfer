@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T15:41:28.666948+08:00",
+  "updated_at": "2027-01-02T16:20:19.037279+08:00",
   "ideas": [
     {
       "id": "hujan_es",
@@ -220,6 +220,15 @@
       "source_filename": "kenapa_tanah_wangi_saat_hujan.mp4",
       "title": "Kenapa Tanah Wangi Saat Hujan, Kak? #shorts",
       "youtube_video_id": "9EimpwIjoHE"
+    },
+    {
+      "id": "kenapa_laron_serbu_lampu",
+      "topic": "Kenapa laron muncul habis hujan dan mengerubungi lampu",
+      "angle": "laron keluar setelah hujan lalu bingung oleh cahaya lampu",
+      "core_summary": "Laron adalah rayap bersayap yang terbang setelah hujan untuk kawin; cahaya lampu mengacaukan cara mereka menentukan arah atas",
+      "status": "in_production",
+      "created_at": "2027-01-02T16:20:19.037279+08:00",
+      "updated_at": "2027-01-02T16:20:19.037279+08:00"
     }
   ]
 }
